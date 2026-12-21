@@ -1,0 +1,53 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.navbar-brand {
+    color: #ffc107 !important;
+    font-size: 26px;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ), url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1400");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 130px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.bike-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.bike-card:hover {
+    transform: translateY(-8px);
+}
+
+.bike-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.bike-card h4 {
+    color: #dc3545;
+}
+
+.contact {
+    background: #ffc107;
+}
+

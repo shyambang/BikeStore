@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeZone | Premium Bikes</title>
+
+    <!-- Bootstrap Framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">BIKEZONE</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#bikes">Bikes</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="container text-center">
+        <h1>Find Your Dream Bike</h1>
+        <p>Experience freedom. Experience performance.</p>
+        <a href="#bikes" class="btn btn-warning btn-lg">Explore Bikes</a>
+    </div>
+</section>
+
+<section class="container py-5" id="bikes">
+    <h2 class="text-center mb-4">Our Latest Bikes</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card bike-card">
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=700"
+                     class="card-img-top" alt="Sports motorcycle">
+                <div class="card-body">
+                    <h5>Sports Bike</h5>
+                    <p>Powerful performance and stylish design.</p>
+                    <h4>₹1,50,000</h4>
+                    <button class="btn btn-dark" onclick="buyBike('Sports Bike')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card bike-card">
+                <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=700"
+                     class="card-img-top" alt="Premium motorcycle">
+                <div class="card-body">
+                    <h5>Premium Bike</h5>
+                    <p>Comfortable rides with premium styling.</p>
+                    <h4>₹2,00,000</h4>
+                    <button class="btn btn-dark" onclick="buyBike('Premium Bike')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card bike-card">
+                <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=700"
+                     class="card-img-top" alt="Adventure motorcycle">
+                <div class="card-body">
+                    <h5>Adventure Bike</h5>
+                    <p>Built for adventure and long journeys.</p>
+                    <h4>₹1,80,000</h4>
+                    <button class="btn btn-dark" onclick="buyBike('Adventure Bike')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact text-center py-5" id="contact">
+    <h2>Contact BikeZone</h2>
+    <p>Email: support@bikezone.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer class="bg-dark text-white text-center p-3">
+    © 2026 BikeZone. All Rights Reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
