@@ -50,7 +50,7 @@ pipeline {
                 sh '''
                     docker run -d \
                     --name bikestore-container \
-                    -p 8080:80 \
+                    -p 8081:80 \
                     --restart unless-stopped \
                     bikestore:latest
                 '''
